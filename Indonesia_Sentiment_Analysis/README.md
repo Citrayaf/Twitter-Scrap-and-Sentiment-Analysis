@@ -1,4 +1,3 @@
-# Twitter-COVID19-Indonesia-Sentiment-Analysis---Lexicon-Based
 LEXICON BASED Twitter Bahasa Indonesia Sentiment Analysis
 ============================================================
 This works is an improvement from various sources that is used to explore, generate dataset, and analysis.
@@ -18,14 +17,6 @@ How to use:
 	to modify lexicon, stop words and slang words
 3. Sentiment and Data Analysis:
 	open Analysis.ipynb to do this
-
-Hope that this is usefull.
-
-
-Regards,
-
-Evan Martua
-
 
 References:
 https://github.com/louisowen6/NLP_bahasa_resources <br>
