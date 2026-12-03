@@ -19,6 +19,7 @@ How to use:
 	open Analysis.ipynb to do this
 
 References:
+
 https://github.com/louisowen6/NLP_bahasa_resources <br>
 https://github.com/fajri91/InSet<br>
 https://github.com/abhimantramb/elang/blob/master/word2vec/utils/swear-words.txt <br>
